@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**isakibul/isakibul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sakibul Islam 👋
 
-Here are some ideas to get you started:
+**Full-Stack Developer | Backend & Systems Enthusiast**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://isakibul.online/) · Bogura, Bangladesh
+
+</div>
+
+## About me
+
+I'm a software developer who enjoys turning ideas into useful products—from polished web experiences to reliable backend systems. I work mostly with TypeScript and JavaScript, and I'm especially interested in APIs, microservices, real-time features, and practical AI integrations.
+
+## What I work with
+
+- **Languages:** TypeScript, JavaScript, Python
+- **Web:** React, Next.js, Node.js, Express
+- **Data & messaging:** PostgreSQL, MongoDB, Redis, RabbitMQ
+- **Tools & infrastructure:** Docker, Git, S3-compatible storage
+
+## Selected projects
+
+- **[HireNova](https://github.com/isakibul/hirenova)** — An AI-powered hiring platform for jobseekers, recruiters, and hiring teams.
+- **[E-Commerce Microservices](https://github.com/isakibul/e-commerce-microservice)** — A full-stack commerce platform built with independently deployable backend services.
+
+## Get in touch
+
+Visit my [portfolio](https://isakibul.online/) to learn more about my work.
+
+> Stay = ["Hungry", "Foolish", "Humble"]
