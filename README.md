@@ -61,23 +61,6 @@ I turn ideas into **practical, polished, and dependable digital products**—fro
 
 ---
 
-## 📊 GitHub Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=isakibul&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github">
-  <img height="165" alt="Sakibul's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=isakibul&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true&rank_icon=github">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=isakibul&layout=compact&theme=tokyonight&hide_border=true">
-  <img height="165" alt="Sakibul's most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isakibul&layout=compact&theme=default&hide_border=true">
-</picture>
-
-</div>
-
----
-
 ## 🧭 What I'm Focused On
 
 ```text
